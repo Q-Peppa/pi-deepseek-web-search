@@ -1,0 +1,13 @@
+{
+  "name": "pi-deepseek-web-search",
+  "version": "1.0.0",
+  "description": "Injects DeepSeek's server-side web_search tool into pi provider requests and shows a live search indicator",
+  "keywords": ["pi-package", "pi", "deepseek", "web-search", "extension"],
+  "license": "MIT",
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*"
+  },
+  "pi": {
+    "extensions": ["./extensions"]
+  }
+}
